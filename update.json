@@ -17,21 +17,19 @@
     {
       "version": "2.0.58",
       "versionCode": 20058,
-      "releaseNotes": "VetriPOS v2.0.58 — see GitHub release for details.",
+      "releaseNotes": "VetriPOS v2.0.58 — see GitHub release for details. solved bug in price  tap",
       "downloadUrlWindows": "https://github.com/Vetrivakai2025/TextilePOS-Releases/releases/download/v2.0.58/VetriPOS-2.0.58-setup.exe",
       "sha256Windows": "38f3aafe1bb140644a0b63333ae87710f301be2c7fc27659bc9ac491f9c750f7",
       "isMandatory": false,
       "minVersionCode": 0,
-      "rolloutPercent": 0,
+      "rolloutPercent": 100,
       "installArgs": "/quiet /norestart",
-      "shopTypes": [],
+      "shopTypes": ["mill"],
       "excludeShopTypes": [],
       "onlyMachineIds": [],
       "excludeMachineIds": [],
       "shopUsernames": [],
-      "testMachineIds": [
-        "010203040506"
-      ]
+      "testMachineIds": []
     },
     {
       "version": "2.0.55",
