@@ -22,16 +22,14 @@
       "sha256Windows": "b8eda98f128b34d212a4f63a9cb7c4d6c916a65117a8aac07aff1e01c3c04c76",
       "isMandatory": false,
       "minVersionCode": 0,
-      "rolloutPercent": 0,
+      "rolloutPercent": 100,
       "installArgs": "/quiet /norestart",
-      "shopTypes": [],
+      "shopTypes": ["MILL"],
       "excludeShopTypes": [],
       "onlyMachineIds": [],
       "excludeMachineIds": [],
       "shopUsernames": [],
-      "testMachineIds": [
-        "010203040506"
-      ]
+      "testMachineIds": []
     },
     {
       "version": "2.0.59",
