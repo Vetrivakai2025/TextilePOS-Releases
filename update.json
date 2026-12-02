@@ -1,19 +1,38 @@
 {
-  "version": "2.0.60",
-  "versionCode": 20060,
-  "releaseNotes": "VetriPOS v2.0.60 — see GitHub release for details.",
-  "downloadUrlWindows": "https://github.com/Vetrivakai2025/TextilePOS-Releases/releases/download/v2.0.60/VetriPOS-2.0.60-setup.exe",
+  "version": "2.0.61",
+  "versionCode": 20061,
+  "releaseNotes": "VetriPOS v2.0.61 — see GitHub release for details.",
+  "downloadUrlWindows": "https://github.com/Vetrivakai2025/TextilePOS-Releases/releases/download/v2.0.61/VetriPOS-2.0.61-setup.exe",
   "downloadUrlMac": "https://github.com/Vetrivakai2025/TextilePOS/releases/download/v2.0.1/VetriPOS-2.0.1.dmg",
   "isMandatory": false,
   "minVersionCode": 0,
   "rolloutPercent": 0,
   "installArgs": "/quiet /norestart",
   "updateAvailable": true,
-  "sha256Windows": "b8eda98f128b34d212a4f63a9cb7c4d6c916a65117a8aac07aff1e01c3c04c76",
+  "sha256Windows": "b68f88ee2ef24b73a64076f6137263b4ebd9b1040b00f662800fdb3335e037da",
   "testMachineIds": [
     "010203040506"
   ],
   "releases": [
+    {
+      "version": "2.0.61",
+      "versionCode": 20061,
+      "releaseNotes": "VetriPOS v2.0.61 — see GitHub release for details.",
+      "downloadUrlWindows": "https://github.com/Vetrivakai2025/TextilePOS-Releases/releases/download/v2.0.61/VetriPOS-2.0.61-setup.exe",
+      "sha256Windows": "b68f88ee2ef24b73a64076f6137263b4ebd9b1040b00f662800fdb3335e037da",
+      "isMandatory": false,
+      "minVersionCode": 0,
+      "rolloutPercent": 0,
+      "installArgs": "/quiet /norestart",
+      "shopTypes": [],
+      "excludeShopTypes": [],
+      "onlyMachineIds": [],
+      "excludeMachineIds": [],
+      "shopUsernames": [],
+      "testMachineIds": [
+        "010203040506"
+      ]
+    },
     {
       "version": "2.0.60",
       "versionCode": 20060,
@@ -22,14 +41,16 @@
       "sha256Windows": "b8eda98f128b34d212a4f63a9cb7c4d6c916a65117a8aac07aff1e01c3c04c76",
       "isMandatory": false,
       "minVersionCode": 0,
-      "rolloutPercent": 100,
+      "rolloutPercent": 0,
       "installArgs": "/quiet /norestart",
-      "shopTypes": ["mill"],
+      "shopTypes": [],
       "excludeShopTypes": [],
       "onlyMachineIds": [],
       "excludeMachineIds": [],
       "shopUsernames": [],
-      "testMachineIds": []
+      "testMachineIds": [
+        "010203040506"
+      ]
     },
     {
       "version": "2.0.59",
