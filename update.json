@@ -29,7 +29,7 @@
       "onlyMachineIds": [],
       "excludeMachineIds": [],
       "shopUsernames": [],
-      "testMachineIds": []
+      "testMachineIds": ["200b74252d22"]
     },
     {
       "version": "2.0.60",
