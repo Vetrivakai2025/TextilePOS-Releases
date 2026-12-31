@@ -6,12 +6,11 @@
   "downloadUrlMac": "https://github.com/Vetrivakai2025/TextilePOS/releases/download/v2.0.1/VetriPOS-2.0.1.dmg",
   "isMandatory": false,
   "minVersionCode": 0,
-  "rolloutPercent": 100,
+  "rolloutPercent": 0,
   "installArgs": "/quiet /norestart",
   "updateAvailable": true,
   "sha256Windows": "8c939f433e141e0e6d6cf5f497c157ddb872bd58d4dd9a97c20122a17d4a5894",
   "testMachineIds": [
-    "9ec8e7b3af2b"
   ],
   "releases": [
     {
@@ -29,9 +28,7 @@
       "onlyMachineIds": [],
       "excludeMachineIds": [],
       "shopUsernames": [],
-      "testMachineIds": [
-        "9ec8e7b3af2b"
-      ]
+      "testMachineIds": []
     },
     {
       "version": "2.0.63",
