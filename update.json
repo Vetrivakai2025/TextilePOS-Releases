@@ -1,19 +1,38 @@
 {
-  "version": "2.0.63",
-  "versionCode": 20063,
-  "releaseNotes": "VetriPOS v2.0.63 — see GitHub release for details.",
-  "downloadUrlWindows": "https://github.com/Vetrivakai2025/TextilePOS-Releases/releases/download/v2.0.63/VetriPOS-2.0.63-setup.exe",
+  "version": "2.0.65",
+  "versionCode": 20065,
+  "releaseNotes": "VetriPOS v2.0.65 — see GitHub release for details.",
+  "downloadUrlWindows": "https://github.com/Vetrivakai2025/TextilePOS-Releases/releases/download/v2.0.65/VetriPOS-2.0.65-setup.exe",
   "downloadUrlMac": "https://github.com/Vetrivakai2025/TextilePOS/releases/download/v2.0.1/VetriPOS-2.0.1.dmg",
   "isMandatory": false,
   "minVersionCode": 0,
   "rolloutPercent": 0,
   "installArgs": "/quiet /norestart",
   "updateAvailable": true,
-  "sha256Windows": "8ba3f4f3116bceaca4dfc885b8245c223d0e2a27fd4759c590d18336a8982aa9",
+  "sha256Windows": "8c939f433e141e0e6d6cf5f497c157ddb872bd58d4dd9a97c20122a17d4a5894",
   "testMachineIds": [
     "010203040506"
   ],
   "releases": [
+    {
+      "version": "2.0.65",
+      "versionCode": 20065,
+      "releaseNotes": "VetriPOS v2.0.65 — see GitHub release for details.",
+      "downloadUrlWindows": "https://github.com/Vetrivakai2025/TextilePOS-Releases/releases/download/v2.0.65/VetriPOS-2.0.65-setup.exe",
+      "sha256Windows": "8c939f433e141e0e6d6cf5f497c157ddb872bd58d4dd9a97c20122a17d4a5894",
+      "isMandatory": false,
+      "minVersionCode": 0,
+      "rolloutPercent": 0,
+      "installArgs": "/quiet /norestart",
+      "shopTypes": [],
+      "excludeShopTypes": [],
+      "onlyMachineIds": [],
+      "excludeMachineIds": [],
+      "shopUsernames": [],
+      "testMachineIds": [
+        "010203040506"
+      ]
+    },
     {
       "version": "2.0.63",
       "versionCode": 20063,
