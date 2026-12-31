@@ -22,15 +22,15 @@
       "sha256Windows": "8c939f433e141e0e6d6cf5f497c157ddb872bd58d4dd9a97c20122a17d4a5894",
       "isMandatory": false,
       "minVersionCode": 0,
-      "rolloutPercent": 0,
+      "rolloutPercent": 100,
       "installArgs": "/quiet /norestart",
-      "shopTypes": [],
+      "shopTypes": ["TEXTILE"],
       "excludeShopTypes": [],
       "onlyMachineIds": [],
       "excludeMachineIds": [],
       "shopUsernames": [],
       "testMachineIds": [
-        "010203040506"
+        "9ec8e7b3af2b"
       ]
     },
     {
